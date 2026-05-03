@@ -2,6 +2,7 @@
 
 | Date | Title | Location |
 |---|---|---|
+| May 2026 | ✨ Let's Animate ✨: An Introduction to Rive.app | [Minnebar 20](https://sessions.minnestar.org/sessions/1961) |
 | Oct 2025 | Spiral Betty | [Minnedemo 41](https://minnestar.org/minnedemo) |
 | Sep 2025 | SVGR | [Livefront](https://livefront.com) Weekly Web Mob |
 | Aug 2025 | Storybook 9 | [Livefront](https://livefront.com) Monthly Web Summit |
