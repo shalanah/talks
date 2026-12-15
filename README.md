@@ -2,7 +2,7 @@
 
 | Date | Title | Location |
 |---|---|---|
-| Dec 2026 | My Career Path + QA | University of Northwestern, St. Paul - DevOps Course |
+| Dec 2026 | My Career Path + QA | University of Northwestern St. Paul - DevOps Course |
 | Dec 2026 | Super Snowflake Maker Part 2  | [JSMN](https://www.meetup.com/javascriptmn/)  |
 | Jul 2026 | ✨ Let's Animate ✨: An Introduction to Rive.app | [Livefront](https://livefront.com) Monthly Web Summit  |
 | May 2026 | ✨ Let's Animate ✨: An Introduction to Rive.app | [Minnebar 20](https://sessions.minnestar.org/sessions/1961) |
